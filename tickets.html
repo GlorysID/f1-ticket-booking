@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formula 1 - Tiket</title>
+    <link rel="stylesheet" href="dist/styles.css" />
+  </head>
+  <body class="bg-gray-50">
+    <div class="flex h-screen">
+      <div class="w-64 gradient-dark text-white p-6 shadow-lg sidebar-slide">
+        <div class="mb-8 flex items-center gap-3 logo-float">
+          <img
+            src="OIP-removebg-preview.png"
+            alt="F1 Logo"
+            class="h-10 w-auto"
+          />
+          <div>
+            <h1 class="text-xl font-bold">FORMULA 1</h1>
+            <p class="text-xs text-gray-400">Tiket Booking</p>
+          </div>
+        </div>
+        <nav class="space-y-4">
+          <a
+            href="index.html"
+            class="flex items-center gap-3 px-4 py-3 text-gray-300 hover:bg-gray-700 rounded-lg transition btn-hover"
+          >
+            <svg
+              class="w-5 h-5 icon-spin"
+              fill="currentColor"
+              viewBox="0 0 20 20"
+            >
+              <path
+                d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"
+              />
+            </svg>
+            <span>Dashboard</span>
+          </a>
+          <a
+            href="tickets.html"
+            class="flex items-center gap-3 px-4 py-3 bg-red-600 text-white rounded-lg hover:bg-red-700 transition btn-hover"
+          >
+            <svg
+              class="w-5 h-5 icon-spin"
+              fill="currentColor"
+              viewBox="0 0 20 20"
+            >
+              <path
+                d="M4 4a2 2 0 00-2 2v4a2 2 0 002 2V6h10a2 2 0 00-2-2H4zm2 6a2 2 0 012-2h8a2 2 0 012 2v4a2 2 0 01-2 2H8a2 2 0 01-2-2v-4zm6 4a2 2 0 100-4 2 2 0 000 4z"
+              />
+            </svg>
+            <span>Tiket</span>
+          </a>
+          <a
+            href="customers.html"
+            class="flex items-center gap-3 px-4 py-3 text-gray-300 hover:bg-gray-700 rounded-lg transition btn-hover"
+          >
+            <svg
+              class="w-5 h-5 icon-spin"
+              fill="currentColor"
+              viewBox="0 0 20 20"
+            >
+              <path
+                d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v4h8v-4zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-3a5.972 5.972 0 00-.75-2.906A3.005 3.005 0 0119 15v3h-3zM4.75 12.094A5.973 5.973 0 004 15v3H1v-3a3 3 0 013.75-2.906z"
+              />
+            </svg>
+            <span>Pembeli</span>
+          </a>
+          <a
+            href="orders.html"
+            class="flex items-center gap-3 px-4 py-3 text-gray-300 hover:bg-gray-700 rounded-lg transition btn-hover"
+          >
+            <svg
+              class="w-5 h-5 icon-spin"
+              fill="currentColor"
+              viewBox="0 0 20 20"
+            >
+              <path
+                d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"
+              />
+              <path
+                d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"
+              />
+            </svg>
+            <span>Pesan</span>
+          </a>
+          <a
+            href="reports.html"
+            class="flex items-center gap-3 px-4 py-3 text-gray-300 hover:bg-gray-700 rounded-lg transition btn-hover"
+          >
+            <svg
+              class="w-5 h-5 icon-spin"
+              fill="currentColor"
+              viewBox="0 0 20 20"
+            >
+              <path
+                d="M10.5 1.5H19a1 1 0 011 1v15a1 1 0 01-1 1H1a1 1 0 01-1-1V4.5a1 1 0 011-1h9V1.5z"
+              />
+              <path
+                fill-rule="evenodd"
+                d="M13 3H7v2.5H5V5h10v.5h-2V3z"
+                clip-rule="evenodd"
+              />
+            </svg>
+            <span>Laporan</span>
+          </a>
+        </nav>
+        <div
+          class="mt-12 p-4 bg-red-600 bg-opacity-20 border border-red-500 rounded-lg animate-pulse"
+        >
+          <p class="text-xs text-gray-300 mb-2">Target Bulanan</p>
+          <p class="text-2xl font-bold text-red-400 mb-3">1250</p>
+          <div class="w-full bg-gray-700 rounded-full h-2">
+            <div class="bg-red-600 h-2 rounded-full" style="width: 72%"></div>
+          </div>
+          <p class="text-xs text-gray-400 mt-2">
+            Lihat progres tiket dan kapasitas event
+          </p>
+        </div>
+      </div>
+      <div class="flex-1 overflow-auto">
+        <div
+          class="bg-white border-b border-gray-200 p-6 shadow-sm header-slide"
+        >
+          <div class="flex justify-between items-center">
+            <div>
+              <h2 class="text-3xl font-bold text-gray-900">Manajemen Tiket</h2>
+              <p class="text-gray-500 text-sm mt-1">
+                Kelola paket tiket dan kategori penjualan untuk setiap event.
+              </p>
+            </div>
+            <div class="flex items-center gap-4">
+              <input
+                type="text"
+                placeholder="Cari paket tiket..."
+                class="px-4 py-2 bg-gray-100 rounded-lg text-sm text-gray-700 placeholder-gray-500 focus:outline-none focus:bg-white focus:border focus:border-red-500 w-64 transition"
+              />
+              <button
+                class="p-2 hover:bg-gray-100 rounded-lg transition icon-spin"
+              >
+                <svg
+                  class="w-6 h-6 text-gray-600"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M15 17h5l-1.405-1.405A2.032 2.032 0 0120 15.171V11a6 6 0 00-12 0v4.171A2.032 2.032 0 006.405 15.595L5 17h5m5 4v2m0 0v2m0-2h-2m2 0h2"
+                  />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="p-6 content-fade">
+          <div class="bg-white rounded-3xl p-6 shadow mb-8 card-hover">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6">
+              <div>
+                <h4 class="text-xl font-bold text-gray-900">Form Admin Tiket</h4>
+                <p class="text-gray-500 text-sm mt-1">
+                  Input data tiket untuk CRUD di nantinya PHP + MySQL.
+                </p>
+              </div>
+              <span class="inline-flex items-center rounded-full bg-red-100 text-red-700 px-3 py-1 text-sm font-medium">
+                Admin mode
+              </span>
+            </div>
+            <form action="tickets_admin.php" method="post" class="grid gap-6 md:grid-cols-2">
+              <input type="hidden" name="ticket_id" value="" />
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-2">Nama Paket</label>
+                <input
+                  type="text"
+                  name="ticket_name"
+                  placeholder="Contoh: VIP Weekend"
+                  class="w-full rounded-2xl border border-gray-200 px-4 py-3 text-sm text-gray-900 focus:border-red-500 focus:outline-none"
+                />
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-2">Kategori</label>
+                <select
+                  name="category"
+                  class="w-full rounded-2xl border border-gray-200 px-4 py-3 text-sm text-gray-900 focus:border-red-500 focus:outline-none"
+                >
+                  <option value="VIP">VIP</option>
+                  <option value="Grandstand">Grandstand</option>
+                  <option value="General Admission">General Admission</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-2">Harga</label>
+                <input
+                  type="number"
+                  name="price"
+                  placeholder="Harga tiket"
+                  class="w-full rounded-2xl border border-gray-200 px-4 py-3 text-sm text-gray-900 focus:border-red-500 focus:outline-none"
+                />
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-2">Ketersediaan</label>
+                <input
+                  type="number"
+                  name="available"
+                  placeholder="Jumlah tersedia"
+                  class="w-full rounded-2xl border border-gray-200 px-4 py-3 text-sm text-gray-900 focus:border-red-500 focus:outline-none"
+                />
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-2">Tanggal Event</label>
+                <input
+                  type="date"
+                  name="event_date"
+                  class="w-full rounded-2xl border border-gray-200 px-4 py-3 text-sm text-gray-900 focus:border-red-500 focus:outline-none"
+                />
+              </div>
+              <div class="md:col-span-2">
+                <label class="block text-sm font-medium text-gray-700 mb-2">Deskripsi</label>
+                <textarea
+                  name="description"
+                  rows="3"
+                  placeholder="Ringkasan paket tiket"
+                  class="w-full rounded-2xl border border-gray-200 px-4 py-3 text-sm text-gray-900 focus:border-red-500 focus:outline-none"
+                ></textarea>
+              </div>
+              <div class="md:col-span-2 flex flex-wrap gap-3 justify-end">
+                <button
+                  type="submit"
+                  name="action"
+                  value="create"
+                  class="rounded-2xl bg-red-600 px-5 py-3 text-sm font-semibold text-white hover:bg-red-700 transition"
+                >
+                  Simpan Tiket
+                </button>
+                <button
+                  type="submit"
+                  name="action"
+                  value="update"
+                  class="rounded-2xl border border-gray-200 bg-white px-5 py-3 text-sm font-semibold text-gray-900 hover:bg-gray-50 transition"
+                >
+                  Update Tiket
+                </button>
+                <button
+                  type="submit"
+                  name="action"
+                  value="delete"
+                  class="rounded-2xl border border-red-200 bg-red-50 px-5 py-3 text-sm font-semibold text-red-700 hover:bg-red-100 transition"
+                >
+                  Hapus Tiket
+                </button>
+              </div>
+            </form>
+          </div>
+          <div class="grid grid-cols-4 gap-6 mb-8 stats-container">
+            <div class="bg-white rounded-lg p-6 shadow card-hover">
+              <p class="text-gray-500 text-sm mb-1">Paket VIP</p>
+              <h3 class="text-3xl font-bold text-gray-900">1.320</h3>
+              <p class="text-green-600 text-xs mt-2">Terjual bulan ini</p>
+            </div>
+            <div class="bg-white rounded-lg p-6 shadow card-hover">
+              <p class="text-gray-500 text-sm mb-1">Grandstand</p>
+              <h3 class="text-3xl font-bold text-gray-900">2.180</h3>
+              <p class="text-green-600 text-xs mt-2">
+                Tingkat permintaan tinggi
+              </p>
+            </div>
+            <div class="bg-white rounded-lg p-6 shadow card-hover">
+              <p class="text-gray-500 text-sm mb-1">Pendapatan</p>
+              <h3 class="text-3xl font-bold text-gray-900">$2.4M</h3>
+              <p class="text-green-600 text-xs mt-2">Periode kwartal</p>
+            </div>
+            <div class="bg-white rounded-lg p-6 shadow card-hover">
+              <p class="text-gray-500 text-sm mb-1">Kapasitas sisa</p>
+              <h3 class="text-3xl font-bold text-gray-900">18%</h3>
+              <p class="text-orange-600 text-xs mt-2">
+                Tersisa untuk event upcoming
+              </p>
+            </div>
+          </div>
+          <div class="grid grid-cols-3 gap-6 mb-8">
+            <div class="col-span-2 bg-white rounded-lg p-6 shadow card-hover">
+              <div class="flex justify-between items-center mb-6">
+                <div>
+                  <h4 class="text-lg font-bold text-gray-900">
+                    Paket Tiket Unggulan
+                  </h4>
+                  <p class="text-gray-500 text-sm mt-1">
+                    Detail paket tiket untuk balapan terdepan.
+                  </p>
+                </div>
+              </div>
+              <div class="space-y-4">
+                <div
+                  class="rounded-2xl border border-gray-200 p-4 hover:shadow-md transition"
+                >
+                  <div class="flex justify-between items-center mb-3">
+                    <span class="text-sm text-gray-500">VIP</span>
+                    <span class="text-sm text-red-600 font-semibold"
+                      >$1,780</span
+                    >
+                  </div>
+                  <p class="text-gray-800 font-semibold">
+                    Akses paddock, sesi latihan, dan hospitality.
+                  </p>
+                </div>
+                <div
+                  class="rounded-2xl border border-gray-200 p-4 hover:shadow-md transition"
+                >
+                  <div class="flex justify-between items-center mb-3">
+                    <span class="text-sm text-gray-500">Grandstand</span>
+                    <span class="text-sm text-red-600 font-semibold">$950</span>
+                  </div>
+                  <p class="text-gray-800 font-semibold">
+                    Tempat duduk premium dan akses area fan zone.
+                  </p>
+                </div>
+                <div
+                  class="rounded-2xl border border-gray-200 p-4 hover:shadow-md transition"
+                >
+                  <div class="flex justify-between items-center mb-3">
+                    <span class="text-sm text-gray-500">General Admission</span>
+                    <span class="text-sm text-red-600 font-semibold">$420</span>
+                  </div>
+                  <p class="text-gray-800 font-semibold">
+                    Akses umum untuk sesi kualifikasi dan balapan.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="bg-white rounded-lg p-6 shadow card-hover">
+              <h4 class="text-lg font-bold text-gray-900 mb-4">
+                Ringkasan Ketersediaan
+              </h4>
+              <div class="space-y-4">
+                <div>
+                  <div class="flex justify-between text-xs text-gray-600 mb-2">
+                    <span>VIP</span><span>45%</span>
+                  </div>
+                  <div class="h-2 bg-gray-200 rounded-full">
+                    <div
+                      class="h-2 bg-red-600 rounded-full"
+                      style="width: 45%"
+                    ></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="flex justify-between text-xs text-gray-600 mb-2">
+                    <span>Grandstand</span><span>58%</span>
+                  </div>
+                  <div class="h-2 bg-gray-200 rounded-full">
+                    <div
+                      class="h-2 bg-orange-500 rounded-full"
+                      style="width: 58%"
+                    ></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="flex justify-between text-xs text-gray-600 mb-2">
+                    <span>General Admission</span><span>72%</span>
+                  </div>
+                  <div class="h-2 bg-gray-200 rounded-full">
+                    <div
+                      class="h-2 bg-yellow-500 rounded-full"
+                      style="width: 72%"
+                    ></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="bg-white rounded-lg p-6 shadow table-section card-hover">
+            <div class="flex justify-between items-center mb-6">
+              <h4 class="text-lg font-bold text-gray-900">
+                Daftar Paket Tiket
+              </h4>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="w-full">
+                <thead>
+                  <tr class="border-b border-gray-200">
+                    <th
+                      class="text-left py-3 px-4 text-xs font-semibold text-gray-600"
+                    >
+                      PAKET
+                    </th>
+                    <th
+                      class="text-left py-3 px-4 text-xs font-semibold text-gray-600"
+                    >
+                      HARGA
+                    </th>
+                    <th
+                      class="text-left py-3 px-4 text-xs font-semibold text-gray-600"
+                    >
+                      KAPASITAS
+                    </th>
+                    <th
+                      class="text-left py-3 px-4 text-xs font-semibold text-gray-600"
+                    >
+                      STATUS
+                    </th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-gray-200">
+                  <tr class="hover:bg-gray-50 transition table-row">
+                    <td class="py-4 px-4">
+                      <span class="font-medium text-gray-900"
+                        >VIP Track Pass</span
+                      >
+                    </td>
+                    <td class="py-4 px-4 text-gray-900">$1,780</td>
+                    <td class="py-4 px-4 text-gray-900">120</td>
+                    <td class="py-4 px-4">
+                      <span
+                        class="inline-flex items-center px-3 py-1 rounded-full bg-green-100 text-green-800 text-xs font-medium"
+                        >Tersedia</span
+                      >
+                    </td>
+                  </tr>
+                  <tr class="hover:bg-gray-50 transition table-row">
+                    <td class="py-4 px-4">
+                      <span class="font-medium text-gray-900"
+                        >Grandstand Explorer</span
+                      >
+                    </td>
+                    <td class="py-4 px-4 text-gray-900">$950</td>
+                    <td class="py-4 px-4 text-gray-900">340</td>
+                    <td class="py-4 px-4">
+                      <span
+                        class="inline-flex items-center px-3 py-1 rounded-full bg-green-100 text-green-800 text-xs font-medium"
+                        >Tersedia</span
+                      >
+                    </td>
+                  </tr>
+                  <tr class="hover:bg-gray-50 transition table-row">
+                    <td class="py-4 px-4">
+                      <span class="font-medium text-gray-900"
+                        >General Entry</span
+                      >
+                    </td>
+                    <td class="py-4 px-4 text-gray-900">$420</td>
+                    <td class="py-4 px-4 text-gray-900">560</td>
+                    <td class="py-4 px-4">
+                      <span
+                        class="inline-flex items-center px-3 py-1 rounded-full bg-yellow-100 text-yellow-800 text-xs font-medium"
+                        >Terbatas</span
+                      >
+                    </td>
+                  </tr>
+                  <tr class="hover:bg-gray-50 transition table-row">
+                    <td class="py-4 px-4">
+                      <span class="font-medium text-gray-900"
+                        >Pit Lane Access</span
+                      >
+                    </td>
+                    <td class="py-4 px-4 text-gray-900">$1,220</td>
+                    <td class="py-4 px-4 text-gray-900">30</td>
+                    <td class="py-4 px-4">
+                      <span
+                        class="inline-flex items-center px-3 py-1 rounded-full bg-red-100 text-red-800 text-xs font-medium"
+                        >Habis</span
+                      >
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

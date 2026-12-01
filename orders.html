@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formula 1 - Pesanan</title>
+    <link rel="stylesheet" href="dist/styles.css" />
+  </head>
+  <body class="bg-gray-50">
+    <div class="flex h-screen">
+      <div class="w-64 gradient-dark text-white p-6 shadow-lg sidebar-slide">
+        <div class="mb-8 flex items-center gap-3 logo-float">
+          <img
+            src="OIP-removebg-preview.png"
+            alt="F1 Logo"
+            class="h-10 w-auto"
+          />
+          <div>
+            <h1 class="text-xl font-bold">FORMULA 1</h1>
+            <p class="text-xs text-gray-400">Tiket Booking</p>
+          </div>
+        </div>
+        <nav class="space-y-4">
+          <a
+            href="index.html"
+            class="flex items-center gap-3 px-4 py-3 text-gray-300 hover:bg-gray-700 rounded-lg transition btn-hover"
+          >
+            <svg
+              class="w-5 h-5 icon-spin"
+              fill="currentColor"
+              viewBox="0 0 20 20"
+            >
+              <path
+                d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"
+              />
+            </svg>
+            <span>Dashboard</span>
+          </a>
+          <a
+            href="tickets.html"
+            class="flex items-center gap-3 px-4 py-3 text-gray-300 hover:bg-gray-700 rounded-lg transition btn-hover"
+          >
+            <svg
+              class="w-5 h-5 icon-spin"
+              fill="currentColor"
+              viewBox="0 0 20 20"
+            >
+              <path
+                d="M4 4a2 2 0 00-2 2v4a2 2 0 002 2V6h10a2 2 0 00-2-2H4zm2 6a2 2 0 012-2h8a2 2 0 012 2v4a2 2 0 01-2 2H8a2 2 0 01-2-2v-4zm6 4a2 2 0 100-4 2 2 0 000 4z"
+              />
+            </svg>
+            <span>Tiket</span>
+          </a>
+          <a
+            href="customers.html"
+            class="flex items-center gap-3 px-4 py-3 text-gray-300 hover:bg-gray-700 rounded-lg transition btn-hover"
+          >
+            <svg
+              class="w-5 h-5 icon-spin"
+              fill="currentColor"
+              viewBox="0 0 20 20"
+            >
+              <path
+                d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v4h8v-4zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-3a5.972 5.972 0 00-.75-2.906A3.005 3.005 0 0119 15v3h-3zM4.75 12.094A5.973 5.973 0 004 15v3H1v-3a3 3 0 013.75-2.906z"
+              />
+            </svg>
+            <span>Pembeli</span>
+          </a>
+          <a
+            href="orders.html"
+            class="flex items-center gap-3 px-4 py-3 bg-red-600 text-white rounded-lg hover:bg-red-700 transition btn-hover"
+          >
+            <svg
+              class="w-5 h-5 icon-spin"
+              fill="currentColor"
+              viewBox="0 0 20 20"
+            >
+              <path
+                d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"
+              />
+              <path
+                d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"
+              />
+            </svg>
+            <span>Pesan</span>
+          </a>
+          <a
+            href="reports.html"
+            class="flex items-center gap-3 px-4 py-3 text-gray-300 hover:bg-gray-700 rounded-lg transition btn-hover"
+          >
+            <svg
+              class="w-5 h-5 icon-spin"
+              fill="currentColor"
+              viewBox="0 0 20 20"
+            >
+              <path
+                d="M10.5 1.5H19a1 1 0 011 1v15a1 1 0 01-1 1H1a1 1 0 01-1-1V4.5a1 1 0 011-1h9V1.5z"
+              />
+              <path
+                fill-rule="evenodd"
+                d="M13 3H7v2.5H5V5h10v.5h-2V3z"
+                clip-rule="evenodd"
+              />
+            </svg>
+            <span>Laporan</span>
+          </a>
+        </nav>
+        <div
+          class="mt-12 p-4 bg-red-600 bg-opacity-20 border border-red-500 rounded-lg animate-pulse"
+        >
+          <p class="text-xs text-gray-300 mb-2">Pesanan baru hari ini</p>
+          <p class="text-2xl font-bold text-red-400 mb-3">86</p>
+          <div class="w-full bg-gray-700 rounded-full h-2">
+            <div class="bg-red-600 h-2 rounded-full" style="width: 62%"></div>
+          </div>
+          <p class="text-xs text-gray-400 mt-2">
+            Pantau proses permintaan tiket secara real-time.
+          </p>
+        </div>
+      </div>
+      <div class="flex-1 overflow-auto">
+        <div
+          class="bg-white border-b border-gray-200 p-6 shadow-sm header-slide"
+        >
+          <div class="flex justify-between items-center">
+            <div>
+              <h2 class="text-3xl font-bold text-gray-900">
+                Manajemen Pesanan
+              </h2>
+              <p class="text-gray-500 text-sm mt-1">
+                Lihat status pesanan tiket dan triase pengiriman.
+              </p>
+            </div>
+            <div class="flex items-center gap-4">
+              <input
+                type="text"
+                placeholder="Cari pesanan..."
+                class="px-4 py-2 bg-gray-100 rounded-lg text-sm text-gray-700 placeholder-gray-500 focus:outline-none focus:bg-white focus:border focus:border-red-500 w-64 transition"
+              />
+              <button
+                class="p-2 hover:bg-gray-100 rounded-lg transition icon-spin"
+              >
+                <svg
+                  class="w-6 h-6 text-gray-600"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M15 17h5l-1.405-1.405A2.032 2.032 0 0120 15.171V11a6 6 0 00-12 0v4.171A2.032 2.032 0 006.405 15.595L5 17h5m5 4v2m0 0v2m0-2h-2m2 0h2"
+                  />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="p-6 content-fade">
+          <div class="bg-white rounded-3xl p-6 shadow mb-8 card-hover">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6">
+              <div>
+                <h4 class="text-xl font-bold text-gray-900">Form Admin Pesanan</h4>
+                <p class="text-gray-500 text-sm mt-1">
+                  Kelola status pesanan dan data checkout untuk backend PHP.
+                </p>
+              </div>
+              <span class="inline-flex items-center rounded-full bg-red-100 text-red-700 px-3 py-1 text-sm font-medium">
+                Admin mode
+              </span>
+            </div>
+            <form action="orders_admin.php" method="post" class="grid gap-6 md:grid-cols-2">
+              <input type="hidden" name="order_id" value="" />
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-2">ID Pesanan</label>
+                <input
+                  type="text"
+                  name="order_code"
+                  placeholder="ORD-12345"
+                  class="w-full rounded-2xl border border-gray-200 px-4 py-3 text-sm text-gray-900 focus:border-red-500 focus:outline-none"
+                />
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-2">Email Pelanggan</label>
+                <input
+                  type="email"
+                  name="customer_email"
+                  placeholder="email@domain.com"
+                  class="w-full rounded-2xl border border-gray-200 px-4 py-3 text-sm text-gray-900 focus:border-red-500 focus:outline-none"
+                />
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-2">Tipe Tiket</label>
+                <select
+                  name="ticket_type"
+                  class="w-full rounded-2xl border border-gray-200 px-4 py-3 text-sm text-gray-900 focus:border-red-500 focus:outline-none"
+                >
+                  <option value="VIP">VIP</option>
+                  <option value="Grandstand">Grandstand</option>
+                  <option value="General Admission">General Admission</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-2">Jumlah</label>
+                <input
+                  type="number"
+                  name="quantity"
+                  placeholder="Jumlah tiket"
+                  class="w-full rounded-2xl border border-gray-200 px-4 py-3 text-sm text-gray-900 focus:border-red-500 focus:outline-none"
+                />
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-2">Total</label>
+                <input
+                  type="number"
+                  name="total_price"
+                  placeholder="Total harga"
+                  class="w-full rounded-2xl border border-gray-200 px-4 py-3 text-sm text-gray-900 focus:border-red-500 focus:outline-none"
+                />
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-2">Status</label>
+                <select
+                  name="status"
+                  class="w-full rounded-2xl border border-gray-200 px-4 py-3 text-sm text-gray-900 focus:border-red-500 focus:outline-none"
+                >
+                  <option value="Pending">Pending</option>
+                  <option value="Processing">Processing</option>
+                  <option value="Completed">Completed</option>
+                  <option value="Cancelled">Cancelled</option>
+                </select>
+              </div>
+              <div class="md:col-span-2">
+                <label class="block text-sm font-medium text-gray-700 mb-2">Tanggal Pesanan</label>
+                <input
+                  type="date"
+                  name="order_date"
+                  class="w-full rounded-2xl border border-gray-200 px-4 py-3 text-sm text-gray-900 focus:border-red-500 focus:outline-none"
+                />
+              </div>
+              <div class="md:col-span-2">
+                <label class="block text-sm font-medium text-gray-700 mb-2">Catatan Pesan</label>
+                <textarea
+                  name="order_notes"
+                  rows="3"
+                  placeholder="Instruksi khusus, catatan admin"
+                  class="w-full rounded-2xl border border-gray-200 px-4 py-3 text-sm text-gray-900 focus:border-red-500 focus:outline-none"
+                ></textarea>
+              </div>
+              <div class="md:col-span-2 flex flex-wrap gap-3 justify-end">
+                <button
+                  type="submit"
+                  name="action"
+                  value="create"
+                  class="rounded-2xl bg-red-600 px-5 py-3 text-sm font-semibold text-white hover:bg-red-700 transition"
+                >
+                  Tambahkan Pesanan
+                </button>
+                <button
+                  type="submit"
+                  name="action"
+                  value="update"
+                  class="rounded-2xl border border-gray-200 bg-white px-5 py-3 text-sm font-semibold text-gray-900 hover:bg-gray-50 transition"
+                >
+                  Update Pesanan
+                </button>
+                <button
+                  type="submit"
+                  name="action"
+                  value="delete"
+                  class="rounded-2xl border border-red-200 bg-red-50 px-5 py-3 text-sm font-semibold text-red-700 hover:bg-red-100 transition"
+                >
+                  Hapus Pesanan
+                </button>
+              </div>
+            </form>
+          </div>
+          <div class="grid grid-cols-4 gap-6 mb-8 stats-container">
+            <div class="bg-white rounded-lg p-6 shadow card-hover">
+              <p class="text-gray-500 text-sm mb-1">Pesanan Baru</p>
+              <h3 class="text-3xl font-bold text-gray-900">46</h3>
+              <p class="text-green-600 text-xs mt-2">Menunggu verifikasi</p>
+            </div>
+            <div class="bg-white rounded-lg p-6 shadow card-hover">
+              <p class="text-gray-500 text-sm mb-1">Diproses</p>
+              <h3 class="text-3xl font-bold text-gray-900">130</h3>
+              <p class="text-blue-600 text-xs mt-2">Dalam antrian tugas</p>
+            </div>
+            <div class="bg-white rounded-lg p-6 shadow card-hover">
+              <p class="text-gray-500 text-sm mb-1">Selesai</p>
+              <h3 class="text-3xl font-bold text-gray-900">210</h3>
+              <p class="text-green-600 text-xs mt-2">Tiket sudah dikirim</p>
+            </div>
+            <div class="bg-white rounded-lg p-6 shadow card-hover">
+              <p class="text-gray-500 text-sm mb-1">Ditunda</p>
+              <h3 class="text-3xl font-bold text-gray-900">28</h3>
+              <p class="text-orange-600 text-xs mt-2">Perlu tindak lanjut</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-3 gap-6 mb-8">
+            <div class="col-span-2 bg-white rounded-lg p-6 shadow card-hover">
+              <div class="flex justify-between items-center mb-6">
+                <div>
+                  <h4 class="text-lg font-bold text-gray-900">
+                    Ringkasan Pesanan
+                  </h4>
+                  <p class="text-gray-500 text-sm mt-1">
+                    Status pesanan tiket untuk event besar berikutnya.
+                  </p>
+                </div>
+              </div>
+              <div class="grid grid-cols-2 gap-4">
+                <div
+                  class="rounded-2xl border border-gray-200 p-4 hover:shadow-md transition"
+                >
+                  <p class="text-xs text-gray-500">Pesanan VIP</p>
+                  <p class="text-2xl font-bold text-gray-900 mt-3">84</p>
+                </div>
+                <div
+                  class="rounded-2xl border border-gray-200 p-4 hover:shadow-md transition"
+                >
+                  <p class="text-xs text-gray-500">Pesanan Group</p>
+                  <p class="text-2xl font-bold text-gray-900 mt-3">62</p>
+                </div>
+                <div
+                  class="rounded-2xl border border-gray-200 p-4 hover:shadow-md transition"
+                >
+                  <p class="text-xs text-gray-500">Pesanan Online</p>
+                  <p class="text-2xl font-bold text-gray-900 mt-3">150</p>
+                </div>
+                <div
+                  class="rounded-2xl border border-gray-200 p-4 hover:shadow-md transition"
+                >
+                  <p class="text-xs text-gray-500">Pesanan Offline</p>
+                  <p class="text-2xl font-bold text-gray-900 mt-3">90</p>
+                </div>
+              </div>
+            </div>
+            <div class="bg-white rounded-lg p-6 shadow card-hover">
+              <h4 class="text-lg font-bold text-gray-900 mb-4">
+                Proses Terkini
+              </h4>
+              <div class="space-y-4">
+                <div
+                  class="rounded-2xl border border-gray-200 p-4 hover:shadow-md transition"
+                >
+                  <p class="text-xs text-gray-500">Order #00124</p>
+                  <p class="font-semibold text-gray-900 mt-2">
+                    Menunggu konfirmasi pembayaran
+                  </p>
+                </div>
+                <div
+                  class="rounded-2xl border border-gray-200 p-4 hover:shadow-md transition"
+                >
+                  <p class="text-xs text-gray-500">Order #00126</p>
+                  <p class="font-semibold text-gray-900 mt-2">
+                    Menyiapkan tiket fisik
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="bg-white rounded-lg p-6 shadow table-section card-hover">
+            <div class="flex justify-between items-center mb-6">
+              <h4 class="text-lg font-bold text-gray-900">
+                Daftar Pesanan Terbaru
+              </h4>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="w-full">
+                <thead>
+                  <tr class="border-b border-gray-200">
+                    <th
+                      class="text-left py-3 px-4 text-xs font-semibold text-gray-600"
+                    >
+                      ORDER
+                    </th>
+                    <th
+                      class="text-left py-3 px-4 text-xs font-semibold text-gray-600"
+                    >
+                      PEMBELI
+                    </th>
+                    <th
+                      class="text-left py-3 px-4 text-xs font-semibold text-gray-600"
+                    >
+                      TOTAL
+                    </th>
+                    <th
+                      class="text-left py-3 px-4 text-xs font-semibold text-gray-600"
+                    >
+                      STATUS
+                    </th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-gray-200">
+                  <tr class="hover:bg-gray-50 transition table-row">
+                    <td class="py-4 px-4 font-medium text-gray-900">#00124</td>
+                    <td class="py-4 px-4 text-gray-900">Vina Arsy</td>
+                    <td class="py-4 px-4 text-gray-900">$1,780</td>
+                    <td class="py-4 px-4">
+                      <span
+                        class="inline-flex items-center px-3 py-1 rounded-full bg-yellow-100 text-yellow-800 text-xs font-medium"
+                        >Menunggu</span
+                      >
+                    </td>
+                  </tr>
+                  <tr class="hover:bg-gray-50 transition table-row">
+                    <td class="py-4 px-4 font-medium text-gray-900">#00125</td>
+                    <td class="py-4 px-4 text-gray-900">Iqbal Pratama</td>
+                    <td class="py-4 px-4 text-gray-900">$950</td>
+                    <td class="py-4 px-4">
+                      <span
+                        class="inline-flex items-center px-3 py-1 rounded-full bg-blue-100 text-blue-800 text-xs font-medium"
+                        >Diproses</span
+                      >
+                    </td>
+                  </tr>
+                  <tr class="hover:bg-gray-50 transition table-row">
+                    <td class="py-4 px-4 font-medium text-gray-900">#00126</td>
+                    <td class="py-4 px-4 text-gray-900">Nina Wulandari</td>
+                    <td class="py-4 px-4 text-gray-900">$1,220</td>
+                    <td class="py-4 px-4">
+                      <span
+                        class="inline-flex items-center px-3 py-1 rounded-full bg-green-100 text-green-800 text-xs font-medium"
+                        >Selesai</span
+                      >
+                    </td>
+                  </tr>
+                  <tr class="hover:bg-gray-50 transition table-row">
+                    <td class="py-4 px-4 font-medium text-gray-900">#00127</td>
+                    <td class="py-4 px-4 text-gray-900">Rafi Akbar</td>
+                    <td class="py-4 px-4 text-gray-900">$420</td>
+                    <td class="py-4 px-4">
+                      <span
+                        class="inline-flex items-center px-3 py-1 rounded-full bg-red-100 text-red-800 text-xs font-medium"
+                        >Ditolak</span
+                      >
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
